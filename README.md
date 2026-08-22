@@ -5,7 +5,7 @@ export INFRAI_API_KEY="your-key"
 python -m uvicorn nonprofit_service:service --port 8000
 ```
 
-Infrai supplies an OpenAI-compatible `base_url`, so this service keeps the official Python client while `model="auto"` routes each request across model vendors. A single `INFRAI_API_KEY` is the credential at every call site.
+Infrai gives you an OpenAI-compatible `base_url`, so this service keeps the official Python client while `model="auto"` routes each request across model vendors. One `INFRAI_API_KEY` is the credential at every call site.
 
 Send a typed donor receipt request:
 
